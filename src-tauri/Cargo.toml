@@ -1,0 +1,29 @@
+[package]
+name = "betheboss"
+version = "0.1.0"
+description = "Interactive 2D team office & usage command desk for local AI coding agents"
+authors = ["huhu994"]
+license = "MIT"
+edition = "2024"
+
+[lib]
+name = "betheboss_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = ["tray-icon", "image-png"] }
+tauri-plugin-notification = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+rusqlite = { version = "0.32", features = ["bundled"] }
+chrono = { version = "0.4", features = ["serde"] }
+dirs = "6"
+tokio = { version = "1", features = ["rt-multi-thread", "time", "sync", "macros"] }
+anyhow = "1"
+percent-encoding = "2"
+
+[dev-dependencies]
+tempfile = "3"
