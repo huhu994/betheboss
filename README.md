@@ -2,6 +2,21 @@
 
 A native macOS menu-bar command desk and interactive 16-bit pixel office for your local AI coding agents (**Antigravity**, **Codex CLI**, and **Claude Code**).
 
+![BeTheBoss Pixel Office & Detail Drawer](docs/screenshots/office-light.png)
+
+## Screenshots
+
+| Dark Mode · Neon Livehouse / KTV & Cyberpunk Cast | Unified Usage Dashboard |
+| :---: | :---: |
+| ![Neon Livehouse Dark Mode](docs/screenshots/livehouse-dark.png) | ![Unified Usage Dashboard](docs/screenshots/usage-dashboard.png) |
+
+<details>
+<summary>Token-Points Unlock Shop (4 Scenes · 3 Casts · 2 Pets)</summary>
+
+![Token-Points Unlock Shop](docs/screenshots/shop-gallery.png)
+
+</details>
+
 ## Highlights
 
 - **Zero-config, strictly read-only**: Monitors local SQLite databases and JSONL transcripts without modifying any agent client configuration.
