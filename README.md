@@ -1,5 +1,7 @@
 # BeTheBoss
 
+English | [简体中文](README.zh-CN.md)
+
 A native macOS menu-bar command desk and interactive 16-bit pixel office for your local AI coding agents (**Antigravity**, **Codex CLI**, and **Claude Code**).
 
 ![BeTheBoss Pixel Office & Detail Drawer](docs/screenshots/office-light.png)
